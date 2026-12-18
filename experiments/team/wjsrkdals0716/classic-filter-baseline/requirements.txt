@@ -1,0 +1,3 @@
+# Classical filter baseline (in addition to the root requirements.txt)
+opencv-python-headless
+matplotlib

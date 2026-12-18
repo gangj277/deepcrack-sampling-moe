@@ -1,0 +1,4 @@
+# CrackSeg9k + SegFormer-B2 (in addition to the root requirements.txt)
+# The Colab run used the preinstalled transformers; its version was not recorded.
+transformers
+matplotlib
